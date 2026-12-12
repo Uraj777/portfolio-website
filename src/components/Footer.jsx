@@ -13,7 +13,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-right">
-          <a className="footer-link" href="https://github.com/cser-utkarsh-raj" target="_blank" rel="noopener noreferrer">
+          <a className="footer-link" href="https://github.com/Uraj777" target="_blank" rel="noopener noreferrer">
             <Github size={16} /> GitHub
           </a>
           <button className="footer-top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
