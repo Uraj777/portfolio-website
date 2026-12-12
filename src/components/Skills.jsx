@@ -9,11 +9,11 @@ const groups = [
   },
   {
     title: 'Tools',
-    items: ['Git', 'GitHub', 'Docker', 'Jenkins', 'Maven', 'Postman' , 'Antigravity'],
+    items: ['Git', 'GitHub', 'Docker', 'Postman', 'Maven', 'Vercel', 'Render', 'WordPress', 'Jenkins (training)'],
   },
   {
     title: 'Core Concepts',
-    items: ['REST APIs', 'Microservices', 'OOP', 'DSA', 'DBMS', 'Operating Systems', 'Computer Networks', 'CI/CD' , 'AI/ML Fundamentals'],
+    items: ['REST APIs', 'OOP', 'DSA', 'DBMS', 'SQL', 'Agile', 'Testing', 'CI/CD Fundamentals', 'Computer Networks'],
   },
 ];
 
