@@ -9,48 +9,55 @@ endobj
 << /Type /Pages /Kids [5 0 R] /Count 1 >>
 endobj
 4 0 obj
-<< /Length 5787 >>
+<< /Length 6249 >>
 stream
-0.06 0.32 0.25 rg BT /F2 24 Tf 1 0 0 1 40 753.00 Tm (UTKARSH RAJ) Tj ET
-0.3 0.33 0.36 rg BT /F1 9 Tf 1 0 0 1 40 729.00 Tm (Software Developer | Python / FastAPI / Java | India | Open to relocate) Tj ET
-0.3 0.33 0.36 rg BT /F1 9 Tf 1 0 0 1 40 717.00 Tm (rajutkarsh1910@gmail.com | +91 9507866197 | github.com/Uraj777) Tj ET
-0.68 0.73 0.70 RG .5 w 40 701.00 m 570 701.00 l S
-0.06 0.32 0.25 rg BT /F2 11 Tf 1 0 0 1 40 695.00 Tm (PROFESSIONAL SUMMARY) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.75 Tf 1 0 0 1 40 678.00 Tm (2026 Computer Science graduate with contract web-development experience and enterprise Java/Spring Boot training. Build Python REST APIs, relational data models and full-stack products using FastAPI, Flask, PostgreSQL, MySQL and React. Comfortable with Docker, API testing and deploying applications.) Tj ET
-0.68 0.73 0.70 RG .5 w 40 662.20 m 570 662.20 l S
-0.06 0.32 0.25 rg BT /F2 11 Tf 1 0 0 1 40 656.20 Tm (TECHNICAL SKILLS) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.75 Tf 1 0 0 1 40 639.20 Tm (Languages: Python, Java, SQL, JavaScript \(ES6+\), HTML5, CSS3) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.75 Tf 1 0 0 1 40 627.40 Tm (Frameworks/Databases: FastAPI, Flask, Spring Boot, React, SQLAlchemy, PostgreSQL, MySQL) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.75 Tf 1 0 0 1 40 615.60 Tm (Tools & Concepts: Git, Docker, Postman, Vercel, Render, WordPress, REST APIs, OOP, DSA, Agile) Tj ET
-0.68 0.73 0.70 RG .5 w 40 599.80 m 570 599.80 l S
-0.06 0.32 0.25 rg BT /F2 11 Tf 1 0 0 1 40 593.80 Tm (PROFESSIONAL EXPERIENCE) Tj ET
-0.10 0.13 0.16 rg BT /F2 9.5 Tf 1 0 0 1 40 576.80 Tm (Web Developer \(Contract\) | Banking Digest | Aug - Sep 2026) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 560.80 Tm (- Improved Lighthouse SEO score from 56 to 85 by refining semantic HTML, structured metadata and JSON-LD markup.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 549.20 Tm (- Optimized images/media delivery with WebP and minified assets; built responsive layouts and embed containers for 2,500+ monthly readers.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 537.60 Tm (- Maintained WordPress publishing workflows, improved UI consistency and resolved redirects and production issues.) Tj ET
-0.10 0.13 0.16 rg BT /F2 9.5 Tf 1 0 0 1 40 526.00 Tm (Software Engineering Trainee | Capgemini Exceller Program | Jan - Jun 2026) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 510.00 Tm (- Developed REST API exercises with Java, Spring Boot, Controller-Service-Repository layering, DTO mappings and input validation.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 498.40 Tm (- Validated 25+ endpoint scenarios in Postman, including status codes, payloads and error responses; practiced Git, SQL and Docker.) Tj ET
-0.68 0.73 0.70 RG .5 w 40 482.80 m 570 482.80 l S
-0.06 0.32 0.25 rg BT /F2 11 Tf 1 0 0 1 40 476.80 Tm (SELECTED PROJECTS) Tj ET
-0.10 0.13 0.16 rg BT /F2 9.5 Tf 1 0 0 1 40 459.80 Tm (myMentor | Python, FastAPI, React, PostgreSQL, Gemini | github.com/Uraj777/myMentor) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 443.80 Tm (- Modeled goals, tracks, modules, days and tasks with SQLAlchemy; exposed modular FastAPI endpoints for roadmap creation and progress tracking.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 432.20 Tm (- Built a roadmap service that attempts AI-generated study plans and falls back to local JSON templates, distributing lessons across a user's timeline.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 420.60 Tm (- Integrated chatbot/study-help endpoints and a React dashboard for sessions, notes, progress and analytics.) Tj ET
-0.10 0.13 0.16 rg BT /F2 9.5 Tf 1 0 0 1 40 409.00 Tm (TerraVault | Python, Flask, SQLAlchemy, PostgreSQL | github.com/Uraj777/TerraVault) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 393.00 Tm (- Designed article, category and tag schemas with indexed slugs, author relationships and published/draft states for a searchable knowledge CMS.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 381.40 Tm (- Implemented article version records, role-aware editorial workflows and community features, with Flask routes/services and database migrations.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 369.80 Tm (- Configured Docker/Gunicorn deployment, PostgreSQL persistence and admin-oriented activity/traffic metrics.) Tj ET
-0.10 0.13 0.16 rg BT /F2 9.5 Tf 1 0 0 1 40 358.20 Tm (StoreBook | Java, Spring Boot, React, MySQL, Docker) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 342.20 Tm (- Developed an inventory and student-request platform using Spring Data JPA CRUD, stock tracking and role-based authorization.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 330.60 Tm (- Configured JWT-secured endpoints and Spring Cloud Gateway/Eureka for centralized routing and microservice discovery.) Tj ET
-0.10 0.13 0.16 rg BT /F2 9.5 Tf 1 0 0 1 40 319.00 Tm (goPanda | React, TypeScript, Tauri 2, Rust | github.com/cser-utkarsh-raj/goPanda) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 303.00 Tm (- Built a local-first Pomodoro/countdown/stopwatch workspace with persistent tasks, time targets, sticky notes and checklists.) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.65 Tf 1 0 0 1 49 291.40 Tm (- Used wall-clock elapsed-time accounting to reduce timer drift and a Tauri bridge to toggle an always-on-top circular desktop widget.) Tj ET
-0.68 0.73 0.70 RG .5 w 40 275.80 m 570 275.80 l S
-0.06 0.32 0.25 rg BT /F2 11 Tf 1 0 0 1 40 269.80 Tm (EDUCATION & CERTIFICATIONS) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.75 Tf 1 0 0 1 40 252.80 Tm (B.Tech, Computer Science & Engineering | Jaipur Engineering College & Research Centre | 2022-2026 | CGPA 8.19) Tj ET
-0.10 0.13 0.16 rg BT /F1 8.75 Tf 1 0 0 1 40 241.00 Tm (HackerRank Python \(Basic\) | Infosys Springboard - Flask Basics | 200+ DSA problems \(resume-reported\)) Tj ET
+0.07 0.32 0.24 rg BT /F2 21.2 Tf 1 0 0 1 40.0 761.0 Tm (UTKARSH RAJ) Tj ET
+0.31 0.35 0.37 rg BT /F1 8.3 Tf 1 0 0 1 40.0 735.0 Tm (Software Developer | Python / FastAPI / Java | India | Open to relocate) Tj ET
+0.31 0.35 0.37 rg BT /F1 8.3 Tf 1 0 0 1 40.0 724.5 Tm (rajutkarsh1910@gmail.com | +91 9507866197 | github.com/Uraj777) Tj ET
+0.78 0.82 0.79 RG .4 w 40 710.0 m 572 710.0 l S
+0.07 0.32 0.24 rg BT /F2 10 Tf 1 0 0 1 40.0 705.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.15 Tf 1 0 0 1 40.0 688.2 Tm (2026 Computer Science graduate with contract web-development experience and enterprise Java/Spring Boot training. Build Python REST) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.15 Tf 1 0 0 1 40.0 677.9 Tm (APIs, relational data models and full-stack products using FastAPI, Flask, PostgreSQL, MySQL and React. Comfortable with Docker, API) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.15 Tf 1 0 0 1 40.0 667.6 Tm (testing and deploying applications.) Tj ET
+0.78 0.82 0.79 RG .4 w 40 653.3 m 572 653.3 l S
+0.07 0.32 0.24 rg BT /F2 10 Tf 1 0 0 1 40.0 648.3 Tm (TECHNICAL SKILLS) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.15 Tf 1 0 0 1 40.0 631.5 Tm (Languages: Python, Java, SQL, JavaScript \(ES6+\), HTML5, CSS3) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.15 Tf 1 0 0 1 40.0 621.2 Tm (Frameworks/Databases: FastAPI, Flask, Spring Boot, React, SQLAlchemy, PostgreSQL, MySQL) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.15 Tf 1 0 0 1 40.0 610.9 Tm (Tools & Concepts: Git, Docker, Postman, Vercel, Render, WordPress, REST APIs, OOP, DSA, Agile) Tj ET
+0.78 0.82 0.79 RG .4 w 40 596.6 m 572 596.6 l S
+0.07 0.32 0.24 rg BT /F2 10 Tf 1 0 0 1 40.0 591.6 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.12 0.15 0.18 rg BT /F2 9 Tf 1 0 0 1 40.0 569.8 Tm (Web Developer \(Contract\) | Banking Digest | Aug - Sep 2026) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 556.8 Tm (- Improved Lighthouse SEO score from 56 to 85 by refining semantic HTML, structured metadata and JSON-LD markup.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 546.6 Tm (- Optimized images/media delivery with WebP and minified assets; built responsive layouts and embed containers for 2,500+ monthly) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 59.0 536.4 Tm (readers.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 526.2 Tm (- Maintained WordPress publishing workflows, improved UI consistency and resolved redirects and production issues.) Tj ET
+0.12 0.15 0.18 rg BT /F2 9 Tf 1 0 0 1 40.0 511.0 Tm (Software Engineering Trainee | Capgemini Exceller Program | Jan - Jun 2026) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 498.0 Tm (- Developed REST API exercises with Java, Spring Boot, Controller-Service-Repository layering, DTO mappings and input validation.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 487.8 Tm (- Validated 25+ endpoint scenarios in Postman, including status codes, payloads and error responses; practiced Git, SQL and Docker.) Tj ET
+0.78 0.82 0.79 RG .4 w 40 473.6 m 572 473.6 l S
+0.07 0.32 0.24 rg BT /F2 10 Tf 1 0 0 1 40.0 468.6 Tm (SELECTED PROJECTS) Tj ET
+0.12 0.15 0.18 rg BT /F2 9 Tf 1 0 0 1 40.0 446.8 Tm (myMentor | Python, FastAPI, React, PostgreSQL, Gemini | github.com/Uraj777/myMentor) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 433.8 Tm (- Modeled goals, tracks, modules, days and tasks with SQLAlchemy; exposed modular FastAPI endpoints for roadmap creation and) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 59.0 423.6 Tm (progress tracking.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 413.4 Tm (- Built a roadmap service that attempts AI-generated study plans and falls back to local JSON templates, distributing lessons across) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 59.0 403.2 Tm (a user's timeline.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 393.0 Tm (- Integrated chatbot/study-help endpoints and a React dashboard for sessions, notes, progress and analytics.) Tj ET
+0.12 0.15 0.18 rg BT /F2 9 Tf 1 0 0 1 40.0 377.8 Tm (TerraVault | Python, Flask, SQLAlchemy, PostgreSQL | github.com/Uraj777/TerraVault) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 364.8 Tm (- Designed article, category and tag schemas with indexed slugs, author relationships and published/draft states for a searchable) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 59.0 354.6 Tm (knowledge CMS.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 344.4 Tm (- Implemented article version records, role-aware editorial workflows and community features, with Flask routes/services and database) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 59.0 334.2 Tm (migrations.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 324.0 Tm (- Configured Docker/Gunicorn deployment, PostgreSQL persistence and admin-oriented activity/traffic metrics.) Tj ET
+0.12 0.15 0.18 rg BT /F2 9 Tf 1 0 0 1 40.0 308.8 Tm (StoreBook | Java, Spring Boot, React, MySQL, Docker) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 295.8 Tm (- Developed an inventory and student-request platform using Spring Data JPA CRUD, stock tracking and role-based authorization.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 285.6 Tm (- Configured JWT-secured endpoints and Spring Cloud Gateway/Eureka for centralized routing and microservice discovery.) Tj ET
+0.12 0.15 0.18 rg BT /F2 9 Tf 1 0 0 1 40.0 270.4 Tm (goPanda | React, TypeScript, Tauri 2, Rust | github.com/cser-utkarsh-raj/goPanda) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 257.4 Tm (- Built a local-first Pomodoro/countdown/stopwatch workspace with persistent tasks, time targets, sticky notes and checklists.) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.05 Tf 1 0 0 1 48.0 247.2 Tm (- Used wall-clock elapsed-time accounting to reduce timer drift and a Tauri bridge to toggle an always-on-top circular desktop widget.) Tj ET
+0.78 0.82 0.79 RG .4 w 40 233.0 m 572 233.0 l S
+0.07 0.32 0.24 rg BT /F2 10 Tf 1 0 0 1 40.0 228.0 Tm (EDUCATION & CERTIFICATIONS) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.15 Tf 1 0 0 1 40.0 211.2 Tm (B.Tech, Computer Science & Engineering | Jaipur Engineering College & Research Centre | 2022-2026 | CGPA 8.19) Tj ET
+0.12 0.15 0.18 rg BT /F1 8.15 Tf 1 0 0 1 40.0 200.9 Tm (HackerRank Python \(Basic\) | Infosys Springboard - Flask Basics | 200+ DSA problems \(resume-reported\)) Tj ET
 endstream
 endobj
 5 0 obj
@@ -66,10 +73,10 @@ xref
 0000000079 00000 n 
 0000000154 00000 n 
 0000000211 00000 n 
-0000006049 00000 n 
-0000006185 00000 n 
+0000006511 00000 n 
+0000006647 00000 n 
 trailer
 << /Size 7 /Root 6 0 R >>
 startxref
-6234
+6696
 %%EOF
