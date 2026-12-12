@@ -9,7 +9,7 @@ const groups = [
   },
   {
     title: 'Tools',
-    items: ['Git', 'GitHub', 'Docker', 'Postman', 'Maven', 'Vercel', 'Render', 'WordPress', 'Jenkins (training)'],
+    items: ['Git', 'GitHub', 'Docker', 'Postman', 'Maven', 'Vercel', 'Render', 'WordPress', 'Jenkins'],
   },
   {
     title: 'Core Concepts',
