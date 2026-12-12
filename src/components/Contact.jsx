@@ -11,8 +11,8 @@ const contactLinks = [
   {
     icon: Github,
     label: 'github',
-    value: 'github.com/cser-utkarsh-raj',
-    href: 'https://github.com/cser-utkarsh-raj',
+    value: 'github.com/Uraj777',
+    href: 'https://github.com/Uraj777',
   },
   {
     icon: Phone,
@@ -23,7 +23,7 @@ const contactLinks = [
   {
     icon: MapPin,
     label: 'location',
-    value: 'Jaipur, Rajasthan',
+    value: 'India · open to relocate',
     href: null,
   },
 ];
