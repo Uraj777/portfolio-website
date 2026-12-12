@@ -1,10 +1,10 @@
 import { Coffee, MapPin, GraduationCap, Award, Trophy } from 'lucide-react';
 
 const facts = [
-  { icon: MapPin, label: 'based in', value: 'Jaipur, Rajasthan' },
-  { icon: GraduationCap, label: 'studying at', value: 'JECRC, 2022–2026' },
-  { icon: Trophy, label: 'placed at', value: 'Capgemini & TCS' },
-  { icon: Award, label: 'HackerRank', value: '5-Star Python' },
+  { icon: MapPin, label: 'location', value: 'India · open to relocate' },
+  { icon: GraduationCap, label: 'graduated', value: 'B.Tech CSE · JECRC, 2026' },
+  { icon: Trophy, label: 'training', value: 'Capgemini Exceller Program' },
+  { icon: Award, label: 'certificate', value: 'HackerRank Python (Basic)' },
   { icon: Coffee, label: 'DSA problems', value: '200+ solved' },
 ];
 
@@ -23,11 +23,10 @@ export default function About() {
               Computer Science graduate with hands-on experience in Python, FastAPI, React, and Java / Spring Boot.
             </p>
             <p className="about-text">
-              Strong foundation in backend development, REST APIs, microservices, MySQL and CI/CD
-              fundamentals — with practical exposure to Docker and Jenkins. I've interned at
-              Capgemini as a Software Engineering Trainee, built microservices-based applications
-              following Agile practices, and shipped everything from typing games to full-stack
-              web platforms.
+              I completed Capgemini's Exceller enterprise training in Java, Spring Boot, SQL and Agile development,
+              and worked as a contract Web Developer at Banking Digest, improving responsive WordPress experiences,
+              site SEO and performance. My projects span Python APIs, Flask, FastAPI, PostgreSQL,
+              React and Docker.
             </p>
 
             <div className="about-facts">
