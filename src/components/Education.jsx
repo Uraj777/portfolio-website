@@ -1,15 +1,15 @@
 import { GraduationCap, Briefcase, Award, BookOpen, Trophy } from 'lucide-react';
 
 const timeline = [
-  { icon: Briefcase, period: 'Aug 2026 – Sep 2026', title: 'Web Developer (Contract)', org: 'BankingDigests · www.bankingdigests.com', accent: '#a3e635', bullets: ['Refined the entire WordPress website UI/UX and functionality.', 'Increased page views by 125% during the two-month contract.', 'Improved the website experience, layout consistency, and usability.'] },
-  { icon: Briefcase, period: 'Jan 2026 – Jun 2026', title: 'Software Engineering Trainee', org: 'Capgemini', accent: '#38bdf8', bullets: ['Enterprise training in Core Java, Spring Boot, React, SQL and REST APIs.', 'Built microservices-based applications following Agile practices.', 'Practical exposure to Docker, Jenkins, Git and CI/CD pipelines.'] },
+  { icon: Briefcase, period: 'Aug 2026 – Sep 2026', title: 'Web Developer (Contract)', org: 'BankingDigests · www.bankingdigests.com', accent: '#a3e635', bullets: ['Improved responsive WordPress layouts, SEO metadata and publishing workflows.', 'Raised Lighthouse SEO score from 56 to 85/100 through semantic HTML and structured metadata.', 'Optimized media delivery using WebP images and asset minification.'] },
+  { icon: Briefcase, period: 'Jan 2026 – Jun 2026', title: 'Software Engineering Trainee', org: 'Capgemini', accent: '#38bdf8', bullets: ['Enterprise training in Core Java, Spring Boot, React, SQL and REST APIs.', 'Built modular REST APIs with layered architecture, DTO mapping and input validation.', 'Practiced API testing with Postman, Docker, Git and CI/CD fundamentals.'] },
   { icon: GraduationCap, period: '2022 – 2026', title: 'B.Tech — Computer Science', org: 'Jaipur Engineering College and Research Centre · CGPA 8.19', accent: '#fb7185', bullets: ['Strong foundation in DSA, OOP, DBMS, OS and Computer Networks.', 'Built multiple full-stack and systems projects during coursework.'] },
   { icon: BookOpen, period: '2020 – 2021', title: 'Higher Secondary (Class XII)', org: 'Public Central School · 72%', accent: '#fbbf24', bullets: [] },
   { icon: BookOpen, period: '2018 – 2019', title: 'Secondary (Class X)', org: 'DAV Public School · 91.60%', accent: '#c084fc', bullets: [] },
 ];
 
 const certs = ['HackerRank Python (Basic)', 'Infosys Springboard – Flask Basics', 'Electronic Arts (EA) – Software Engineering Job Simulation (Forage)'];
-const achievements = ['Secured offers from Capgemini and TCS.', 'Trained in ServiceNow Administration Fundamentals (CSA) & Application Development (CAD).', 'Solved 200+ DSA problems with a 5-Star Python rating on HackerRank.', 'Winner – Zero Hour Summit Debate Competition.'];
+const achievements = ['Completed Capgemini Exceller enterprise software engineering training.', 'Trained in ServiceNow Administration Fundamentals (CSA) & Application Development (CAD).', 'Solved 200+ DSA problems across coding platforms, as reported in my resume.', 'Winner – Zero Hour Summit Debate Competition.'];
 
 export default function Education() {
   return (
