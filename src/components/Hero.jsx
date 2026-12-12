@@ -50,16 +50,15 @@ export default function Hero() {
         </p>
 
         <p className="hero-desc reveal">
-          A B.Tech student passionate about crafting playful, functional software —
-          from typing games to mentorship platforms and cosmic encyclopedias.
-          I love turning ideas into shipped products.
+          A 2026 Computer Science graduate focused on Python backends, full-stack applications and practical software.
+          I build REST APIs with FastAPI, Flask and Spring Boot, and have experience improving production websites.
         </p>
 
         <div className="hero-cta reveal">
-          <a className="btn btn-primary" href="https://github.com/cser-utkarsh-raj" target="_blank" rel="noopener noreferrer">
+          <a className="btn btn-primary" href="https://github.com/Uraj777" target="_blank" rel="noopener noreferrer">
             <Github size={18} /> See my work
           </a>
-          <a className="btn btn-ghost" href="/Utkarsh_Raj_Resume.pdf" download="Utkarsh_Raj_Resume.pdf">
+          <a className="btn btn-ghost" href={`${import.meta.env.BASE_URL}Utkarsh_Raj_Resume.pdf`} download="Utkarsh_Raj_Resume.pdf">
             <FileText size={18} /> Download Resume
           </a>
         </div>
