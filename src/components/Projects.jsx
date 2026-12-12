@@ -95,7 +95,7 @@ const projects = [
       "Game Dev"
     ],
     "accent": "purple",
-    "deployment": null,
+    "deployment": "https://bloom-dot.vercel.app/",
     "repository": "https://github.com/Uraj777/The-Bloom",
     "emoji": "🧟",
     "status": "in development",
@@ -127,24 +127,18 @@ const projects = [
     ]
   },
   {
-    "name": "Medusa",
-    "tagline": "Android creator-studio companion app.",
-    "description": "A Kotlin and Jetpack Compose Android project exploring mobile short-form creator tools and a studio backend gateway.",
-    "tags": [
-      "Kotlin",
-      "Jetpack Compose",
-      "Android",
-      "Room"
-    ],
-    "accent": "purple",
-    "deployment": null,
-    "repository": "https://github.com/Uraj777/Medusa",
-    "emoji": "📱",
-    "status": "experimental",
+    "name": "goPanda",
+    "tagline": "Local-first focus timer and desktop productivity companion.",
+    "description": "A Tauri desktop productivity workspace built with React and TypeScript. Includes Pomodoro, countdown and stopwatch modes, task time targets, sticky notes and an optional always-on-top circular panda widget.",
+    "tags": ["React", "TypeScript", "Tauri 2", "Rust", "localStorage"],
+    "accent": "lime",
+    "deployment": "https://gopanda-dot.vercel.app/",
+    "repository": "https://github.com/cser-utkarsh-raj/goPanda",
+    "emoji": "🐼",
     "features": [
-      "Native Compose app architecture",
-      "Room-backed local data patterns",
-      "Creator workspace and backend integration"
+      "Elapsed wall-clock timer updates to reduce timing drift",
+      "Persistent task goals, progress, notes and checklists",
+      "Tauri desktop bridge for a floating, borderless always-on-top widget"
     ]
   },
   {
@@ -175,7 +169,7 @@ export default function Projects() {
   return (
     <section id="projects" className="section">
       <div className="container">
-        <div className="reveal"><span className="section-label">selected work</span><h2 className="section-title">projects I'm proud of</h2><p className="section-subtitle">Selected work across Python backends, full-stack platforms, Android, developer tools and games. Explore the source code behind each project.</p></div>
+        <div className="reveal"><span className="section-label">selected work</span><h2 className="section-title">projects I'm proud of</h2><p className="section-subtitle">Selected work across Python backends, full-stack platforms, desktop productivity, developer tools and games. Explore the source code behind each project.</p></div>
         <div className="projects-list">
           {projects.map((p, i) => { const a = accentMap[p.accent]; return (
             <article key={p.name} className="project-card reveal" style={{ '--accent': a.color, '--accent-glow': a.glow, transitionDelay: `${i * 80}ms` }}>
