@@ -49,7 +49,7 @@ export default function Nav({ activeSection }) {
         </nav>
 
         <div className="nav-actions">
-          <a className="nav-resume-btn" href="/Utkarsh_Raj_Resume.pdf" download="Utkarsh_Raj_Resume.pdf">
+          <a className="nav-resume-btn" href={`${import.meta.env.BASE_URL}Utkarsh_Raj_Resume.pdf`} download="Utkarsh_Raj_Resume.pdf">
             Resume
           </a>
 
