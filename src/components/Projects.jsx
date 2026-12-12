@@ -65,23 +65,79 @@ const projects = [
     ]
   },
   {
-    "name": "ClickHead",
-    "tagline": "HTTP load testing and performance diagnostics.",
-    "description": "A developer tool for controlled HTTP traffic testing with pacing, concurrency configuration and latency telemetry.",
+    "name": "Shennong",
+    "tagline": "Agricultural intelligence for crop and market decisions.",
+    "description": "A farm-focused application exploring crop recommendations and market-oriented insights for agricultural decision-making.",
     "tags": [
-      "Go",
       "TypeScript",
-      "HTTP",
-      "Performance"
+      "Machine Learning",
+      "Agriculture",
+      "Data"
+    ],
+    "accent": "sky",
+    "deployment": "https://farmhub-dot.vercel.app",
+    "emoji": "🌾",
+    "features": [
+      "Crop planning decision support",
+      "Market-oriented agriculture insights",
+      "Interactive farm-management workflows"
+    ]
+  },
+  {
+    "name": "SLAM",
+    "tagline": "AI-assisted job search and application workspace.",
+    "description": "A career-tech application for discovering roles, understanding candidate fit and organizing job applications.",
+    "tags": [
+      "TypeScript",
+      "AI",
+      "Career Tech"
     ],
     "accent": "yellow",
-    "deployment": "https://clickhead.vercel.app/",
-    "repository": "https://github.com/Uraj777/ClickHead",
-    "emoji": "⚡",
+    "deployment": "https://slam-dot.vercel.app/",
+    "emoji": "🚀",
     "features": [
-      "Concurrent worker-based load engine",
-      "P50/P90/P95/P99 latency analysis",
-      "Local test bench and browser dashboard"
+      "Job opportunity discovery",
+      "Candidate-fit analysis",
+      "Application tracking and tailoring"
+    ]
+  },
+  {
+    "name": "Sailor",
+    "tagline": "Anonymous social discovery and conversations.",
+    "description": "A community-oriented social product exploring conversations and new connections without traditional social profile pressure.",
+    "tags": [
+      "TypeScript",
+      "Social",
+      "Community"
+    ],
+    "accent": "purple",
+    "deployment": "https://sailor-dot.vercel.app/",
+    "emoji": "⛵",
+    "features": [
+      "Anonymous discovery and conversation flows",
+      "Community and interest-based spaces",
+      "Connection-focused user experience"
+    ]
+  },
+  {
+    "name": "goPanda",
+    "tagline": "Local-first focus timer and desktop productivity companion.",
+    "description": "A Tauri desktop productivity workspace built with React and TypeScript. Includes Pomodoro, countdown and stopwatch modes, task time targets, sticky notes and an optional always-on-top circular panda widget.",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Tauri 2",
+      "Rust",
+      "localStorage"
+    ],
+    "accent": "lime",
+    "deployment": "https://gopanda-dot.vercel.app/",
+    "repository": "https://github.com/cser-utkarsh-raj/goPanda",
+    "emoji": "🐼",
+    "features": [
+      "Elapsed wall-clock timer updates to reduce timing drift",
+      "Persistent task goals, progress, notes and checklists",
+      "Tauri desktop bridge for a floating, borderless always-on-top widget"
     ]
   },
   {
@@ -104,62 +160,6 @@ const projects = [
       "Companion, infection and combat systems",
       "Atmospheric lighting, sound and mobile controls"
     ]
-  },
-  {
-    "name": "Castframe Pro",
-    "tagline": "AI creator studio and video pipeline experiments.",
-    "description": "A React/TypeScript studio with an Express backend exploring AI-assisted personas, scripts, visuals and creator workflows.",
-    "tags": [
-      "React",
-      "TypeScript",
-      "Express",
-      "Gemini"
-    ],
-    "accent": "rose",
-    "deployment": null,
-    "repository": "https://github.com/Uraj777/Castframe-Pro",
-    "emoji": "🎬",
-    "status": "experimental",
-    "features": [
-      "Studio dashboard and API gateway",
-      "AI-assisted creator workflow design",
-      "Express backend and typed input validation"
-    ]
-  },
-  {
-    "name": "goPanda",
-    "tagline": "Local-first focus timer and desktop productivity companion.",
-    "description": "A Tauri desktop productivity workspace built with React and TypeScript. Includes Pomodoro, countdown and stopwatch modes, task time targets, sticky notes and an optional always-on-top circular panda widget.",
-    "tags": ["React", "TypeScript", "Tauri 2", "Rust", "localStorage"],
-    "accent": "lime",
-    "deployment": "https://gopanda-dot.vercel.app/",
-    "repository": "https://github.com/cser-utkarsh-raj/goPanda",
-    "emoji": "🐼",
-    "features": [
-      "Elapsed wall-clock timer updates to reduce timing drift",
-      "Persistent task goals, progress, notes and checklists",
-      "Tauri desktop bridge for a floating, borderless always-on-top widget"
-    ]
-  },
-  {
-    "name": "Typing Ninja",
-    "tagline": "Desktop typing-speed practice game.",
-    "description": "A Python desktop project for practicing typing, tracking speed and scoring performance.",
-    "tags": [
-      "Python",
-      "Desktop",
-      "Typing",
-      "Games"
-    ],
-    "accent": "lime",
-    "deployment": null,
-    "repository": "https://github.com/Uraj777/Typing-Ninja2",
-    "emoji": "⌨️",
-    "features": [
-      "Typing exercises and input handling",
-      "Speed and scoring feedback",
-      "Desktop game interface"
-    ]
   }
 ];
 
@@ -169,14 +169,14 @@ export default function Projects() {
   return (
     <section id="projects" className="section">
       <div className="container">
-        <div className="reveal"><span className="section-label">selected work</span><h2 className="section-title">projects I'm proud of</h2><p className="section-subtitle">Selected work across Python backends, full-stack platforms, desktop productivity, developer tools and games. Explore the source code behind each project.</p></div>
+        <div className="reveal"><span className="section-label">selected work</span><h2 className="section-title">projects I'm proud of</h2><p className="section-subtitle">Eight selected projects spanning backend engineering, full-stack applications, AI experiments, productivity software and game development. Open each live demo below.</p></div>
         <div className="projects-list">
           {projects.map((p, i) => { const a = accentMap[p.accent]; return (
             <article key={p.name} className="project-card reveal" style={{ '--accent': a.color, '--accent-glow': a.glow, transitionDelay: `${i * 80}ms` }}>
               <div className="project-card-glow" /><div className="project-head"><div className="project-emoji">{p.emoji}</div>{p.status && <span className="project-status">{p.status}</span>}</div>
               <h3 className="project-name">{p.name}</h3><p className="project-tagline">{p.tagline}</p>
               <div className="project-details"><div className="project-section"><span className="project-section-title">What it does</span><p className="project-desc">{p.description}</p></div><div className="project-section"><span className="project-section-title">Key highlights</span><ul className="project-features">{p.features.map((f) => <li key={f}><span className="project-bullet" style={{ background: a.color }} />{f}</li>)}</ul></div></div>
-              <div className="project-tags">{p.tags.map((t) => <span key={t} className="project-tag">{t}</span>)}</div><div className="project-links">{p.repository && <a className="project-cta" href={p.repository} target="_blank" rel="noopener noreferrer">Source code <ExternalLink size={15} /></a>}{p.deployment && <a className="project-cta" href={p.deployment} target="_blank" rel="noopener noreferrer">Live demo <ExternalLink size={15} /></a>}</div>
+              <div className="project-tags">{p.tags.map((t) => <span key={t} className="project-tag">{t}</span>)}</div><div className="project-links"><a className="project-cta" href={p.deployment} target="_blank" rel="noopener noreferrer">Live demo <ExternalLink size={15} /></a></div>
             </article>
           ); })}
         </div>
