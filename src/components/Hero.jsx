@@ -58,8 +58,8 @@ export default function Hero() {
           <a className="btn btn-primary" href="https://github.com/Uraj777" target="_blank" rel="noopener noreferrer">
             <Github size={18} /> See my work
           </a>
-          <a className="btn btn-ghost" href={`${import.meta.env.BASE_URL}Utkarsh_Raj_Resume.pdf`} download="Utkarsh_Raj_Resume.pdf">
-            <FileText size={18} /> Download Resume
+          <a className="btn btn-ghost" href={`${import.meta.env.BASE_URL}Utkarsh_Raj_Resume.pdf?v=20261212`} target="_blank" rel="noopener noreferrer">
+            <FileText size={18} /> View / Download Resume
           </a>
         </div>
 
